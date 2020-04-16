@@ -1,0 +1,1 @@
+Stage 1 is a stage where some simple tools are created on very simplified game.
